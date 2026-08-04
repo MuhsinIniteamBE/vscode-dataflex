@@ -63,7 +63,8 @@
     "configurationDefaults": {
       "[dataflex]": {
         "editor.wordBasedSuggestions": "off",
-        "editor.trimAutoWhitespace": false
+        "editor.trimAutoWhitespace": false,
+        "editor.formatOnType": true
       }
     }
   },
